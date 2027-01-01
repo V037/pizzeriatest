@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pizzeria Il Cartoccio, Mezzano Inferiore</title>
+<meta name="description" content="Pizzeria da asporto e a domicilio in Via Martiri della Libertà 136, Mezzano Inferiore (PR).">
+<!-- Bozza: non farla comparire su Google. Togli questa riga quando il sito diventa ufficiale. -->
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#1b2456">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%23d98b3a'/%3E%3Ccircle cx='16' cy='16' r='12' fill='%23c9281c'/%3E%3Cg fill='%23fff3d6'%3E%3Ccircle cx='11' cy='12' r='3.5'/%3E%3Ccircle cx='21' cy='14' r='3'/%3E%3Ccircle cx='15' cy='22' r='3.5'/%3E%3C/g%3E%3C/svg%3E">
+<style>
+@font-face{font-family:Lilita;src:url(fonts/lilita-one.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Figtree;src:url(fonts/figtree.woff2) format("woff2");font-weight:300 900;font-display:swap}
+:root{color-scheme:light;--red:#c4261b;--night:#1b2456;--yellow:#ffd33d;--ink:#22160f}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.5 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Lilita,Impact,sans-serif;font-weight:400;line-height:1.05;margin:0;text-wrap:balance}
+h2{font-size:clamp(34px,5vw,52px)}
+p{margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--yellow);outline-offset:3px;border-radius:6px}
+.in{max-width:1240px;margin:auto}
+.band{padding:clamp(44px,6vw,80px) max(5vw,18px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:10px 24px;border-radius:99px;font-weight:750;text-decoration:none;background:var(--yellow);color:var(--ink)}
+.btn:hover{background:#ffe17a}
+.btn.ghost{background:none;color:#fff;box-shadow:inset 0 0 0 2px #fff}
+.btn.ghost:hover{background:#ffffff26}
+.btn.dark{background:var(--ink);color:#fff}
+.btn.dark:hover{background:#4a3022}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+
+/* testata */
+.hero{--g:max(5vw,18px,calc(50vw - 620px));position:relative;overflow:hidden;color:#fff;background:linear-gradient(#1b2456,#3c3a7c 45%,#b8567a 78%,#f59a6a)}
+nav{position:relative;z-index:2;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px var(--g)}
+nav b{font:400 22px Lilita,sans-serif;white-space:nowrap}
+nav div{display:flex;gap:4px}
+nav a{display:grid;place-items:center;min-height:44px;padding:0 10px;font-weight:650;text-decoration:none;white-space:nowrap}
+nav div{margin-right:-10px}
+@media(max-width:480px){nav{gap:6px}nav b{font-size:19px}nav a{padding:0 7px;font-size:16px}nav div{gap:0;margin-right:-7px}}
+nav a:hover{text-decoration:underline;text-underline-offset:5px}
+.say{position:relative;z-index:2;padding:clamp(18px,4vw,40px) var(--g) 0}
+.say h1{font-size:clamp(42px,6vw,76px);max-width:9em}
+.say p{margin:14px 0 22px;max-width:31ch;font-size:19px}
+.scene{display:block;width:100%;height:auto;overflow:visible;margin-top:26px}
+@media(min-width:900px){
+ .hero{height:min(780px,100vh);min-height:620px}
+ .say{width:46%;padding-top:5vh}
+ .scene{position:absolute;right:0;bottom:0;width:min(60%,1100px);margin:0}
+}
+.check{height:28px;background:
+ repeating-linear-gradient(90deg,#c4261bb3 0 14px,#0000 14px 28px),
+ repeating-linear-gradient(#c4261bb3 0 14px,#0000 14px 28px),#fff}
+
+/* menu */
+.head{display:flex;flex-wrap:wrap;gap:8px 40px;align-items:end;justify-content:space-between;margin-bottom:30px}
+.head p{max-width:42ch}
+#pizze{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:34px 24px;margin:0;padding:0;list-style:none}
+#pizze li{display:flex;flex-direction:column}
+#pizze svg{width:100%;height:auto;display:block;margin-bottom:10px}
+#pizze h3{font-size:23px}
+#pizze p{font-size:15px;line-height:1.4;margin:4px 0 6px;color:#5d483c}
+#pizze strong{font-size:18px;font-weight:800;color:var(--red);margin-top:auto}
+#pizze li:first-child{grid-area:span 2/span 2;background:var(--red);color:#fff;border-radius:28px;padding:clamp(18px,3vw,36px);justify-content:center}
+#pizze li:first-child svg{width:min(100%,430px);margin:0 auto 20px}
+#pizze li:first-child h3{font-size:clamp(34px,4.4vw,52px)}
+#pizze li:first-child p{color:#fff;font-size:18px}
+#pizze li:first-child strong{color:var(--yellow);font-size:28px;margin-top:0}
+.note{margin-top:34px;font-size:15px;color:#5d483c;max-width:70ch}
+@media(max-width:760px){#pizze{grid-template-columns:1fr 1fr;gap:28px 16px}#pizze li:first-child{grid-area:span 1/span 2}}
+
+/* ordina */
+.order{display:grid;grid-template-columns:1fr 1fr}
+.order>div{padding:clamp(40px,6vw,80px) max(5vw,18px);display:flex;flex-direction:column;align-items:flex-start;gap:14px}
+.order p{max-width:38ch;font-size:18px;margin-bottom:8px}
+.order .btn{margin-top:auto}
+.home{padding-left:max(5vw,18px,calc(50vw - 620px))!important;background:var(--yellow)}.take{background:var(--red);color:#fff}
+@media(max-width:700px){.order{grid-template-columns:1fr}}
+
+/* dove */
+.where{background:var(--night);color:#fff}
+.where .in{display:grid;grid-template-columns:1.2fr 1fr;gap:36px 64px}
+.where address{font-style:normal;font-size:clamp(21px,2.4vw,28px);line-height:1.35;margin:18px 0 24px}
+dl{margin:18px 0 16px}
+dl div{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 20px;padding:14px 0;border-bottom:1px solid #ffffff40}
+dt{font-size:18px}dd{margin:0;font-weight:800;font-size:20px;font-variant-numeric:tabular-nums}
+@media(max-width:760px){.where .in{grid-template-columns:1fr}}
+footer{background:#121838;color:#d5d9f0;padding:24px max(5vw,18px);font-size:15px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <nav aria-label="Principale"><b>Il Cartoccio</b><div><a href="#menu">Menu</a><a href="#ordina">Ordina</a><a href="#dove">Dove siamo</a></div></nav>
+  <div class="say">
+    <h1>Pizzeria <br>Il Cartoccio</h1>
+    <p>Pizza da asporto e a domicilio a Mezzano Inferiore.</p>
+    <div class="row" id="azioni"><a class="btn" href="#menu">Guarda il menu</a><a class="btn ghost" href="#dove">Come arrivare</a></div>
+  </div>
+
+  <svg class="scene" viewBox="0 0 800 600" role="img" aria-label="Disegno della pizzeria all'angolo della strada, di sera, con la vetrina accesa e uno scooter per le consegne">
+    <defs>
+      <pattern id="brick" width="36" height="20" patternUnits="userSpaceOnUse"><path fill="#a8503a" d="M0 0h36v20H0z"/><path fill="#c06a4c" d="M1 1h34v8H1zM-17 11h34v8h-34zM19 11h34v8H19z"/></pattern>
+      <pattern id="tartan" width="26" height="26" patternUnits="userSpaceOnUse"><path fill="#fff3e2" d="M0 0h26v26H0z"/><path fill="#c4261b" fill-opacity=".62" d="M0 0h13v26H0zM0 0h26v13H0z"/></pattern>
+      <linearGradient id="wall" x2="1"><stop stop-color="#f3c58f"/><stop offset="1" stop-color="#d99a76"/></linearGradient>
+      <linearGradient id="glass" x2="0" y2="1"><stop stop-color="#33201a"/><stop offset="1" stop-color="#6b3418"/></linearGradient>
+      <linearGradient id="glow" x2="0" y2="1"><stop stop-color="#ffd98a" stop-opacity=".75"/><stop offset="1" stop-color="#ffd98a" stop-opacity="0"/></linearGradient>
+      <path id="arc1" d="M455 326Q545 268 635 326"/><path id="arc2" d="M440 368Q545 316 650 368"/>
+      <g id="poplar"><path d="M0 0C-20-40-16-120 0-160C16-120 20-40 0 0"/><path d="M-2 0h4v14h-4z"/></g>
+    </defs>
+
+    <!-- pianura e pioppi -->
+    <g fill="#8b4a78"><use href="#poplar" x="-90" y="530"/><use href="#poplar" x="-50" y="530"/><use href="#poplar" x="-10" y="530"/><use href="#poplar" x="30" y="530"/><use href="#poplar" x="-620" y="530"/><use href="#poplar" x="-580" y="530"/><use href="#poplar" x="-540" y="530"/></g>
+    <path fill="#6c3b70" d="M-3000 540V506Q-700 480-300 500T240 496V540z"/>
+    <path fill="#4a2f66" d="M-330 540v-62l46-30 46 30v62zM-238 540v-44h70v44z"/><path fill="#ffd33d" d="M-294 492h18v20h-18zM-212 508h14v14h-14z"/>
+
+    <!-- strada -->
+    <path fill="#3a3350" d="M-3000 536h7000v400h-7000z"/><path fill="#7c6a7d" d="M-3000 536h7000v14h-7000z"/><path fill="#9b8794" d="M100 528h4000v14H100z"/>
+
+    <!-- edificio -->
+    <path fill="#7c3429" d="M104 42l40-34H4000v34z"/><path fill="#5d241f" d="M104 42h4000v10H104z"/>
+    <path fill="url(#wall)" d="M128 52H810V530H128z"/><path fill="#00000022" d="M128 52H810v12H128z"/>
+    <g><path fill="#4d2a3a" d="M212 76h62v84h-62zM524 76h84v84h-84z"/><path fill="#ffd98a" d="M531 82h32v78h-32zM569 82h32v78h-32z"/><path fill="#3d6b5e" d="M182 74h28v88h-28zM276 74h28v88h-28zM490 74h32v88h-32zM610 74h32v88h-32z"/></g>
+    <!-- balcone -->
+    <path fill="#00000030" d="M150 184H790v26H150z"/><path fill="#e9dccb" d="M140 164H800v22H140z"/><path fill="#b9a594" d="M140 180H800v6H140z"/>
+    <path stroke="#f6efe6" stroke-width="5" fill="none" d="M146 108H796M146 158H796"/><path stroke="#f6efe6" stroke-width="3" stroke-dasharray="3 11" d="M148 133H796" style="stroke-width:50"/>
+
+    <!-- pilastri in mattoni -->
+    <g fill="url(#brick)"><path d="M128 216h46v314h-46zM350 216h50v314h-50zM690 216h120v314H690z"/></g>
+    <path fill="#00000026" d="M166 216h8v314h-8zM392 216h8v314h-8zM690 216h10v314h-10z"/>
+
+    <!-- vetrina sinistra col manifesto -->
+    <path fill="#3b211c" d="M174 236h176v294H174z"/><path fill="#fff6df" d="M184 262h156v252H184z"/>
+    <path fill="#c4261b" d="M184 262h60q-50 8-60 62zM340 514h-70q60-8 70-66z"/>
+    <g id="manifesto" transform="translate(197 326) scale(1.08)"></g>
+
+    <!-- porta e vetrina -->
+    <path fill="#3b211c" d="M400 236h290v294H400z"/><path fill="url(#glass)" d="M412 250h266v264H412z"/>
+    <path fill="url(#glow)" d="M412 250h266v150H412z" opacity=".5"/>
+    <g fill="#ffd98a"><circle cx="446" cy="262" r="7"/><circle cx="636" cy="262" r="7"/></g>
+    <path fill="#ffffff14" d="M590 250h50L520 514h-50z"/>
+    <g font-family="Lilita,Impact,sans-serif" text-anchor="middle">
+      <text font-size="28" fill="#fff" letter-spacing="7"><textPath href="#arc1" startOffset="50%">PIZZERIA</textPath></text>
+      <text font-size="39" fill="#ffd33d" stroke="#c4261b" stroke-width="6" paint-order="stroke" letter-spacing="0"><textPath href="#arc2" startOffset="50%">CARTOCCIO</textPath></text>
+      <text x="545" y="452" font-size="21" fill="#fff">Consegna a domicilio</text>
+    </g>
+    <g transform="translate(545 398)"><ellipse cy="5" rx="74" ry="24" fill="#a85a22"/><ellipse rx="74" ry="23" fill="#e39a45"/><ellipse rx="62" ry="17" fill="#c4261b"/><g fill="#fff3d6"><ellipse cx="-30" cy="-4" rx="14" ry="5"/><ellipse cx="8" cy="6" rx="16" ry="5"/><ellipse cx="34" cy="-5" rx="12" ry="4"/></g><g fill="#3f8a3c"><ellipse cx="-8" cy="-6" rx="9" ry="3"/><ellipse cx="38" cy="5" rx="8" ry="3"/></g></g>
+    <path fill="#e8cf9a" d="M428 250h10v264h-10zM400 510h290v20H400z"/><path fill="#fff" d="M418 388h6v44h-6z"/>
+
+    <!-- tende a quadri -->
+    <g fill="url(#tartan)"><path d="M168 212H356V244q-12 12-23.500 0-12 12-23.500 0-12 12-23.500 0-12 12-23.500 0-12 12-23.500 0-12 12-23.500 0-12 12-23.500 0-12 12-23.500 0z"/><path d="M394 212H696V244q-12.600 12-25.200 0-12.600 12-25.200 0-12.600 12-25.200 0-12.600 12-25.200 0-12.600 12-25.200 0-12.600 12-25.200 0-12.600 12-25.200 0-12.600 12-25.200 0-12.600 12-25.200 0-12.600 12-25.200 0-12.600 12-25.200 0-12.600 12-24.800 0z"/>
+    <path d="M160 212h26q8 60-6 112l-16-14q4-50-4-98zM338 212h28q8 50-2 98l-16 14q-14-60-10-112zM384 212h28q8 60-6 122l-16-14q4-50-6-108zM678 212h32q8 60-2 108l-16 14q-16-60-14-122z"/></g>
+    <path fill="#00000022" d="M160 212H710v8H160z"/>
+
+    <!-- luce sul marciapiede -->
+    <path fill="#ffd98a" opacity=".28" d="M412 530h266l40 70H372z"/>
+
+    <!-- scooter -->
+    <g transform="translate(118 452)">
+      <ellipse cx="84" cy="106" rx="104" ry="8" fill="#1a1630" opacity=".5"/>
+      <g fill="#1d1826"><circle cx="28" cy="84" r="22"/><circle cx="146" cy="84" r="22"/></g><g fill="#cfc9d6"><circle cx="28" cy="84" r="10"/><circle cx="146" cy="84" r="10"/></g>
+      <path fill="none" stroke="#cfc9d6" stroke-width="7" stroke-linecap="round" d="M146 84L124 6"/>
+      <path fill="#ffd33d" d="M0 74Q2 34 42 32H84Q92 34 92 48V68H108Q116 40 112 14Q128 10 134 20Q140 48 138 60Q160 52 174 70Q150 66 136 80Q128 88 116 88H56Q52 58 28 58Q10 58 0 74z"/>
+      <path fill="#d99d12" d="M56 88Q55 78 50 70H106L116 78Q130 76 138 60Q140 84 116 88z"/>
+      <path fill="#22160f" d="M26 32Q24 20 40 20H82Q92 22 90 32z"/>
+      <path fill="none" stroke="#22160f" stroke-width="7" stroke-linecap="round" d="M108 0L128 4"/><circle cx="134" cy="16" r="8" fill="#fff6df"/>
+      <path fill="none" stroke="#1d1826" stroke-width="5" d="M-10 21H34M0 21L22 44"/>
+      <path fill="#c4261b" d="M-16-34H46V18H-16z"/><path fill="#8f1710" d="M-16 8H46V18H-16z"/><path fill="#e0473a" d="M-20-40H50V-30H-20z"/>
+      <circle cx="15" cy="-10" r="13" fill="#e39a45"/><circle cx="15" cy="-10" r="10" fill="#fff3d6"/><g fill="#c4261b"><circle cx="11" cy="-13" r="3"/><circle cx="19" cy="-11" r="3"/><circle cx="14" cy="-5" r="3"/></g>
+    </g>
+  </svg>
+</header>
+<div class="check"></div>
+
+<main>
+<section class="band" id="menu"><div class="in">
+  <div class="head"><h2>Le pizze</h2><p>Dalla margherita a 5&nbsp;€ alle più ricche.</p></div>
+  <ul id="pizze"></ul>
+  <p class="note">Prezzi e ingredienti presi da schede online: possono essere cambiati. Per allergie e intolleranze chiedi sempre alla pizzeria prima di ordinare.</p>
+</div></section>
+
+<section class="order" id="ordina">
+  <div class="home"><h2>A casa tua</h2><p>Consegna a domicilio: scegli la pizza, ordina online e aspetta lo scooter.</p><a class="btn dark" href="https://www.justeat.it/restaurants-pizzeria-il-cartoccio-mezzano-inferiore/menu" target="_blank" rel="noopener">Ordina su Just Eat</a></div>
+  <div class="take"><h2>Da asporto</h2><p>Passa a ritirarla in Via Martiri della Libertà e portala via calda.</p><a class="btn" href="https://www.google.com/maps/dir/?api=1&destination=Pizzeria+Il+Cartoccio+Via+Martiri+della+Libert%C3%A0+136+Mezzano+Inferiore" target="_blank" rel="noopener">Apri le indicazioni</a></div>
+</section>
+
+<section class="band where" id="dove"><div class="in">
+  <div><h2>Dove siamo</h2><address>Via Martiri della Libertà, 136<br>43058 Mezzano Inferiore (PR)</address>
+  <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Pizzeria+Il+Cartoccio+Via+Martiri+della+Libert%C3%A0+136+Mezzano+Inferiore" target="_blank" rel="noopener">Vedi su Google Maps</a></div>
+  <div><h2>Orari</h2><dl><div><dt>Sera</dt><dd>18:30–22:00</dd></div><div><dt>Pranzo, nei feriali</dt><dd>12:00–14:00</dd></div></dl>
+  <p>Orari indicativi: cambiano secondo il giorno, controlla su Google prima di uscire.</p></div>
+</div></section>
+</main>
+
+<footer><div class="in">Bozza dimostrativa, non è il sito ufficiale della pizzeria.</div></footer>
+
+<script>
+{
+/* ---- DA MODIFICARE ---- */
+// Scrivi qui il numero (es. '0521 000000') e comparirà il pulsante "Chiama".
+const TELEFONO = '';
+
+// nome, ingredienti, prezzo, condimenti disegnati sulla pizza
+const PIZZE = [
+  ['Margherita','Pomodoro, mozzarella','5,00',['basilico']],
+  ['Marinara','Pomodoro, origano, aglio','5,00',['aglio','origano'],1],
+  ['Napoli','Pomodoro, mozzarella, acciughe, origano','7,00',['acciughe','origano']],
+  ['Funghi','Pomodoro, mozzarella, funghi','7,00',['funghi']],
+  ['Wurstel','Pomodoro, mozzarella, wurstel','7,00',['wurstel']],
+  ['Prosciutto cotto','Pomodoro, mozzarella, prosciutto cotto','7,00',['cotto']],
+  ['Salsiccia','Pomodoro, mozzarella, salsiccia','7,00',['salsiccia']],
+  ['Diavola','Pomodoro, mozzarella, salame piccante','7,00',['salame']],
+  ['Romana','Pomodoro, mozzarella, acciughe, capperi','7,50',['acciughe','capperi']],
+  ['Patatine','Pomodoro, mozzarella, patatine','7,50',['patatine']],
+  ['Vegetariana','Pomodoro, mozzarella, verdure','7,50',['zucchine','peperoni']],
+  ['Speck','Pomodoro, mozzarella, speck','8,00',['speck']],
+  ['Cotto e funghi','Pomodoro, mozzarella, prosciutto cotto, funghi','8,50',['cotto','funghi']]
+];
+/* ----------------------- */
+
+// ogni condimento: [quanti, disegno centrato su 0,0]
+const T = {
+  basilico:[6,'<path fill="#2f7d32" d="M-7 0Q0-7 8 0Q0 7-7 0"/><path stroke="#8cc76a" stroke-width=".8" d="M-5 0H6"/>'],
+  aglio:[11,'<path fill="#fff6df" stroke="#d9b98a" stroke-width=".6" d="M-3.500 2Q-3-4 0-4T3.500 2Q0 4-3.500 2"/>'],
+  origano:[26,'<path fill="#4c7a34" d="M-1.400 0L0-1L1.600 0L0 1z"/>'],
+  acciughe:[7,'<path fill="none" stroke="#7a4a35" stroke-width="3.600" stroke-linecap="round" d="M-8 1Q-3-4 1 0T9-1"/><path fill="none" stroke="#c79a7c" stroke-width=".9" d="M-8 0Q-3-5 1-1T9-2"/>'],
+  funghi:[9,'<path fill="#e8d3b4" stroke="#8a6444" stroke-width="1" d="M-7 0Q-7-7 0-7T7 0Q5 2 2 1V6H-2V1Q-5 2-7 0"/>'],
+  wurstel:[11,'<circle r="4.800" fill="#c9634a"/><circle r="3.800" fill="#f0a98c"/>'],
+  cotto:[7,'<path fill="#f0a3a0" d="M-9-3Q-3-8 3-5T10 2Q5 7-1 5T-9-3"/><path fill="none" stroke="#fbd3cd" stroke-width="1.500" d="M-6-2Q0-4 7 2"/>'],
+  salsiccia:[12,'<path fill="#8a4a30" d="M-5-1Q-3-5 1-4T5 1Q3 5-1 4T-5-1"/><path fill="#b8704c" d="M-3-1Q-1-4 2-2Q0 0-3-1"/>'],
+  salame:[9,'<circle r="7" fill="#9c1c12"/><circle r="6" fill="#c93a22"/><g fill="#f2a98a"><circle cx="-2" cy="-2" r="1"/><circle cx="2.500" cy="0" r=".9"/><circle cx="-1" cy="3" r="1"/></g>'],
+  capperi:[13,'<circle r="2" fill="#5c7330"/><circle cx="-.500" cy="-.500" r=".8" fill="#a9bb6a"/>'],
+  patatine:[24,'<path fill="#d99a24" d="M-8-1.600H8V2.200H-8z"/><path fill="#ffd25a" d="M-8-1.900H8V.9H-8z"/>'],
+  zucchine:[7,'<circle r="5.600" fill="#3c7a35"/><circle r="4.500" fill="#dbe8a6"/><circle r="1.800" fill="#c3d684"/>'],
+  peperoni:[8,'<path fill="none" stroke="#f0b21c" stroke-width="2.800" stroke-linecap="round" d="M-6 2Q0-6 6 2"/>'],
+  speck:[8,'<path fill="#a3352c" d="M-10-3Q-3-7 3-3T11-2L10 3Q3 1-2 4T-10 2z"/><path fill="none" stroke="#f3cdbb" stroke-width="1.400" d="M-9 1Q-3-2 2 1T10 1"/>']
+};
+// spirale aurea: distribuisce n pezzi in modo uniforme
+const sparsi = (n, r, giro, f) => Array.from({length:n}, (_, i) => {
+  const a = i*2.39996 + giro, d = r*Math.sqrt((i+.6)/n);
+  return `<g transform="translate(${(60+Math.cos(a)*d).toFixed(1)} ${(60+Math.sin(a)*d).toFixed(1)}) rotate(${Math.round(i*77+giro*50)})">${f}</g>`;
+}).join('');
+const pizza = (cond, rossa, s) =>
+  '<ellipse cx="61" cy="65" rx="55" ry="53" fill="#3a160d" opacity=".18"/><circle cx="60" cy="60" r="55" fill="#b8692a"/><circle cx="59.500" cy="59" r="53.500" fill="#e5a04e"/>' +
+  sparsi(1,0,0,'') + `<path fill="none" stroke="#9a4f1c" stroke-width="4" stroke-linecap="round" opacity=".55" d="M14 40q2-6 6-10M70 9q7 1 12 4M108 72q-2 8-6 13M38 107q-7-3-11-7"/>` +
+  '<circle cx="60" cy="60" r="46" fill="#a81d12"/><circle cx="60" cy="60" r="44.500" fill="#cf3320"/>' +
+  (rossa ? '' : sparsi(13,38,s*.7,'<path fill="#fff1cf" d="M-9 0Q-8-7 0-7T10 1Q7 8-1 7T-9 0"/><path fill="#fffaf0" d="M-5-1Q-3-5 2-4Q3-1-5-1"/>')) +
+  cond.map((c, i) => sparsi(T[c][0], 37, s+i*1.3+.4, T[c][1])).join('');
+
+document.getElementById('pizze').innerHTML = PIZZE.map(([n, ing, p, c, r], i) =>
+  `<li><svg viewBox="0 0 120 120" aria-hidden="true">${pizza(c, r, i)}</svg><h3>${n}</h3><p>${ing}</p><strong>${p} €</strong></li>`).join('');
+document.getElementById('manifesto').innerHTML = pizza(['basilico'], 0, 2);
+
+if (TELEFONO) {
+  const a = document.createElement('a');
+  a.className = 'btn'; a.href = 'tel:' + TELEFONO.replace(/[^\d+]/g, ''); a.textContent = 'Chiama ' + TELEFONO;
+  const box = document.getElementById('azioni'); box.firstElementChild.classList.add('ghost'); box.prepend(a);
+}
+}
+</script>
+</body>
+</html>
